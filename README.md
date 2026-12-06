@@ -1,4 +1,4 @@
-# Türkçe RAG arama ölçümü (YapayKod Labs #001)
+# Türkçe RAG arama ölçümü
 
 Türkçe şirket içi belgelerde dört arama yönteminin ve dokuz parçalama ayarının 30 soruyla karşılaştırması. Ölçümlerin anlatımı ve yorumları YapayKod'daki makalede:
 https://yapaykod.com/t/77
