@@ -1,0 +1,15 @@
+
+SORU: Güvenlik anahtarımı kaybettim, kimi aramalıyım?
+  BM25 (ilk 5 harf)  -> Bilgi Güvenliği Kuralları / İki adımlı doğrulama  | 2: Yıllık İzin ve Mazeret İzinleri / Mazeret izinleri
+  Embedding (LaBSE)  -> Bilgi Güvenliği Kuralları / Parola kuralları  | 2: Bilgi Güvenliği Kuralları / Cihaz kaybı
+  Hibrit (RRF)       -> Bilgi Güvenliği Kuralları / İki adımlı doğrulama  | 2: Bilgi Güvenliği Kuralları / Parola kuralları
+
+SORU: Probasyon dönemi ne kadar sürüyor?
+  BM25 (ilk 5 harf)  -> Uzaktan Çalışma ve VPN Kullanımı / Ev ofis desteği  | 2: Yıllık İzin ve Mazeret İzinleri / Kullanılmayan izinler
+  Embedding (LaBSE)  -> İşe Başlama Rehberi / Deneme süresi  | 2: İşe Başlama Rehberi / Zorunlu eğitimler
+  Hibrit (RRF)       -> Yıllık İzin ve Mazeret İzinleri / Kullanılmayan izinler  | 2: Yıllık İzin ve Mazeret İzinleri / Mazeret izinleri
+
+SORU: Park cezası şirket tarafından ödenir mi?
+  BM25 (ilk 5 harf)  -> Yıllık İzin ve Mazeret İzinleri / Hastalık raporu  | 2: Donanım ve Yazılım Talepleri / Arıza ve onarım
+  Embedding (LaBSE)  -> Masraf İadesi Yönergesi / Hangi harcamalar iade edilir  | 2: Uzaktan Çalışma ve VPN Kullanımı / Ev ofis desteği
+  Hibrit (RRF)       -> Yıllık İzin ve Mazeret İzinleri / Hastalık raporu  | 2: Donanım ve Yazılım Talepleri / Arıza ve onarım

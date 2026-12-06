@@ -1,0 +1,33 @@
+Bölüm bazlı parça sayısı: 30, soru sayısı: 30
+
+Yöntem                hit@1  hit@3    MRR
+BM25 (ham kelime)      0.60   0.70   0.67
+BM25 (ilk 5 harf)      0.73   0.83   0.79
+Embedding (LaBSE)      0.87   0.93   0.91
+Hibrit (RRF)           0.87   0.93   0.90
+
+BM25 (ham kelime) ilk 3'te bulamadı:
+  - Kullanmadığım izin günleri seneye aktarılıyor mu?
+  - Ev değiştirirken izin alabilir miyim?
+  - Park cezası şirket tarafından ödenir mi?
+  - Şifremi her üç ayda bir değiştirmem gerekiyor mu?
+  - Güvenlik anahtarımı kaybettim, kimi aramalıyım?
+  - Sahte olduğunu düşündüğüm bir maili nasıl raporlarım?
+  - Laptopum çalındı, ne kadar sürede haber vermeliyim?
+  - Probasyon dönemi ne kadar sürüyor?
+  - Bilgisayarıma kahve döktüm, tamir parasını ben mi öderim?
+
+BM25 (ilk 5 harf) ilk 3'te bulamadı:
+  - Ev değiştirirken izin alabilir miyim?
+  - Park cezası şirket tarafından ödenir mi?
+  - Sahte olduğunu düşündüğüm bir maili nasıl raporlarım?
+  - Probasyon dönemi ne kadar sürüyor?
+  - Bilgisayarıma kahve döktüm, tamir parasını ben mi öderim?
+
+Embedding (LaBSE) ilk 3'te bulamadı:
+  - Fişi kendi adıma aldırırsam kabul edilir mi?
+  - Güvenlik anahtarımı kaybettim, kimi aramalıyım?
+
+Hibrit (RRF) ilk 3'te bulamadı:
+  - Park cezası şirket tarafından ödenir mi?
+  - Probasyon dönemi ne kadar sürüyor?

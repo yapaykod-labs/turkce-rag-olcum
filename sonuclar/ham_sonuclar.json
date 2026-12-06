@@ -1,0 +1,288 @@
+{
+ "ortam": {
+  "python": "3.12.10",
+  "isletim_sistemi": "Windows 11",
+  "paketler": {
+   "sentence-transformers": "6.3.0",
+   "transformers": "5.26.0",
+   "torch": "2.6.0+cu124",
+   "numpy": "2.4.3",
+   "rank-bm25": "0.2.2"
+  },
+  "model": "sentence-transformers/LaBSE@836121a0533e5664b21c7aacc5d22951f2b8b25b",
+  "cihaz": "cpu"
+ },
+ "parca_sayisi": 30,
+ "sorular": [
+  {
+   "soru": "Kullanmadığım izin günleri seneye aktarılıyor mu?",
+   "beklenen_ifade": "en fazla on gün aktarabilirsin",
+   "dogru_parca": "Yıllık İzin ve Mazeret İzinleri / Kullanılmayan izinler",
+   "BM25 (ham kelime)": 4,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Kaç yıl çalışınca yıllık izin yirmi iki güne çıkıyor?",
+   "beklenen_ifade": "yirmi iki iş gününe yükselir",
+   "dogru_parca": "Yıllık İzin ve Mazeret İzinleri / Yıllık izin hakkı",
+   "BM25 (ham kelime)": 1,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Yöneticim izin talebimi onaylamazsa ne olur?",
+   "beklenen_ifade": "bir üst yöneticiye otomatik",
+   "dogru_parca": "Yıllık İzin ve Mazeret İzinleri / İzin talebi nasıl açılır",
+   "BM25 (ham kelime)": 1,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Babalık izni kaç gün?",
+   "beklenen_ifade": "beş gün babalık",
+   "dogru_parca": "Yıllık İzin ve Mazeret İzinleri / Mazeret izinleri",
+   "BM25 (ham kelime)": 1,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Ev değiştirirken izin alabilir miyim?",
+   "beklenen_ifade": "Taşınma için",
+   "dogru_parca": "Yıllık İzin ve Mazeret İzinleri / Mazeret izinleri",
+   "BM25 (ham kelime)": 5,
+   "BM25 (ilk 5 harf)": 6,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 3
+  },
+  {
+   "soru": "Doktordan aldığım raporu İK'ya götürmem gerekiyor mu?",
+   "beklenen_ifade": "kâğıt rapor getirmeniz gerekmez",
+   "dogru_parca": "Yıllık İzin ve Mazeret İzinleri / Hastalık raporu",
+   "BM25 (ham kelime)": 1,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Ankara'da otelde kalırsam en fazla ne kadar ödenir?",
+   "beklenen_ifade": "4.500 TL",
+   "dogru_parca": "Masraf İadesi Yönergesi / Günlük limitler",
+   "BM25 (ham kelime)": 2,
+   "BM25 (ilk 5 harf)": 2,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Park cezası şirket tarafından ödenir mi?",
+   "beklenen_ifade": "trafik cezaları",
+   "dogru_parca": "Masraf İadesi Yönergesi / Hangi harcamalar iade edilir",
+   "BM25 (ham kelime)": 14,
+   "BM25 (ilk 5 harf)": 15,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 6
+  },
+  {
+   "soru": "Fişi kendi adıma aldırırsam kabul edilir mi?",
+   "beklenen_ifade": "Kişi adına düzenlenmiş fişler",
+   "dogru_parca": "Masraf İadesi Yönergesi / Fiş ve fatura kuralları",
+   "BM25 (ham kelime)": 1,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 5,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Masrafımı kaç gün içinde bildirmeliyim?",
+   "beklenen_ifade": "en geç otuz gün içinde",
+   "dogru_parca": "Masraf İadesi Yönergesi / Başvuru süresi ve ödeme",
+   "BM25 (ham kelime)": 1,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Masraf ödemeleri hangi günlerde yatıyor?",
+   "beklenen_ifade": "her ayın 15'inde",
+   "dogru_parca": "Masraf İadesi Yönergesi / Başvuru süresi ve ödeme",
+   "BM25 (ham kelime)": 2,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 2,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Kurumsal kredi kartını kimler alabiliyor?",
+   "beklenen_ifade": "20.000 TL",
+   "dogru_parca": "Masraf İadesi Yönergesi / Kurumsal kart",
+   "BM25 (ham kelime)": 1,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 2,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Haftanın kaç günü evden çalışabilirim?",
+   "beklenen_ifade": "iki gün evden çalışmak",
+   "dogru_parca": "Uzaktan Çalışma ve VPN Kullanımı / Kimler evden çalışabilir",
+   "BM25 (ham kelime)": 1,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "VPN-403 hatası ne demek?",
+   "beklenen_ifade": "uzaktan erişim grubunda değildir",
+   "dogru_parca": "Uzaktan Çalışma ve VPN Kullanımı / Bağlantı sorunları",
+   "BM25 (ham kelime)": 1,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "VPN bağlanıyor ama iç sayfalar açılmıyor, ne yapmalıyım?",
+   "beklenen_ifade": "saatinin doğru olduğunu",
+   "dogru_parca": "Uzaktan Çalışma ve VPN Kullanımı / Bağlantı sorunları",
+   "BM25 (ham kelime)": 1,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Havalimanı wifi'ına bağlanırken nelere dikkat etmeliyim?",
+   "beklenen_ifade": "VPN açılmadan",
+   "dogru_parca": "Uzaktan Çalışma ve VPN Kullanımı / Kamusal ağlar",
+   "BM25 (ham kelime)": 1,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Evden çalışanlara masa sandalye desteği var mı?",
+   "beklenen_ifade": "6.000 TL",
+   "dogru_parca": "Uzaktan Çalışma ve VPN Kullanımı / Ev ofis desteği",
+   "BM25 (ham kelime)": 1,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Şifremi her üç ayda bir değiştirmem gerekiyor mu?",
+   "beklenen_ifade": "zorla değiştirilmez",
+   "dogru_parca": "Bilgi Güvenliği Kuralları / Parola kuralları",
+   "BM25 (ham kelime)": 17,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Parolam en az kaç karakter olmalı?",
+   "beklenen_ifade": "on altı karakter",
+   "dogru_parca": "Bilgi Güvenliği Kuralları / Parola kuralları",
+   "BM25 (ham kelime)": 1,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Güvenlik anahtarımı kaybettim, kimi aramalıyım?",
+   "beklenen_ifade": "4357",
+   "dogru_parca": "Bilgi Güvenliği Kuralları / İki adımlı doğrulama",
+   "BM25 (ham kelime)": 20,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 4,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Sahte olduğunu düşündüğüm bir maili nasıl raporlarım?",
+   "beklenen_ifade": "Oltalama Bildir",
+   "dogru_parca": "Bilgi Güvenliği Kuralları / Oltalama e-postaları",
+   "BM25 (ham kelime)": 9,
+   "BM25 (ilk 5 harf)": 11,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 2
+  },
+  {
+   "soru": "Müşteri verilerini Google Drive'a yükleyebilir miyim?",
+   "beklenen_ifade": "bulut depolama servislerine yüklenemez",
+   "dogru_parca": "Bilgi Güvenliği Kuralları / Veri sınıflandırma",
+   "BM25 (ham kelime)": 1,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Laptopum çalındı, ne kadar sürede haber vermeliyim?",
+   "beklenen_ifade": "iki saat içinde",
+   "dogru_parca": "Bilgi Güvenliği Kuralları / Cihaz kaybı",
+   "BM25 (ham kelime)": 20,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "İlk iş günümde yanımda ne getirmeliyim?",
+   "beklenen_ifade": "IBAN",
+   "dogru_parca": "İşe Başlama Rehberi / İlk gün",
+   "BM25 (ham kelime)": 2,
+   "BM25 (ilk 5 harf)": 3,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Probasyon dönemi ne kadar sürüyor?",
+   "beklenen_ifade": "Deneme süresi iki aydır",
+   "dogru_parca": "İşe Başlama Rehberi / Deneme süresi",
+   "BM25 (ham kelime)": 22,
+   "BM25 (ilk 5 harf)": 22,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 8
+  },
+  {
+   "soru": "KVKK eğitimini ne zamana kadar bitirmeliyim?",
+   "beklenen_ifade": "ilk ayı dolmadan",
+   "dogru_parca": "İşe Başlama Rehberi / Zorunlu eğitimler",
+   "BM25 (ham kelime)": 1,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Yemek kartına ayda ne kadar para yükleniyor?",
+   "beklenen_ifade": "5.500 TL",
+   "dogru_parca": "İşe Başlama Rehberi / Yan haklar",
+   "BM25 (ham kelime)": 1,
+   "BM25 (ilk 5 harf)": 2,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Mesai saatleri esnek mi?",
+   "beklenen_ifade": "istediğin saatte başlayabilirsin",
+   "dogru_parca": "İşe Başlama Rehberi / Çalışma saatleri",
+   "BM25 (ham kelime)": 1,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "İkinci ekran istiyorum, nereden talep ederim?",
+   "beklenen_ifade": "Donanım Talebi",
+   "dogru_parca": "Donanım ve Yazılım Talepleri / Ek donanım talebi",
+   "BM25 (ham kelime)": 1,
+   "BM25 (ilk 5 harf)": 1,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  },
+  {
+   "soru": "Bilgisayarıma kahve döktüm, tamir parasını ben mi öderim?",
+   "beklenen_ifade": "ilk seferde şirket",
+   "dogru_parca": "Donanım ve Yazılım Talepleri / Arıza ve onarım",
+   "BM25 (ham kelime)": 29,
+   "BM25 (ilk 5 harf)": 6,
+   "Embedding (LaBSE)": 1,
+   "Hibrit (RRF)": 1
+  }
+ ]
+}

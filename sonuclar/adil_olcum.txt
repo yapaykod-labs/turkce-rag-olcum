@@ -1,0 +1,10 @@
+Parçalama                          adet  BM25-5 h@3  LaBSE h@3  RRF h@3
+Bölüm bazlı, başlıklı                30        0.83       0.93     0.93
+Bölüm bazlı, başlıksız               30        0.80       0.97     0.90
+50/12 pencere, başlıksız             28        0.80       0.77     0.73
+50/12 pencere + belge adı            27        0.73       0.77     0.77
+50/12 pencere + belge/bölüm adı      27        0.77       0.70     0.77
+kendi BM25 (log(1+...))    hit@1 0.73  hit@3 0.83  MRR 0.79
+rank_bm25 BM25Okapi        hit@1 0.73  hit@3 0.80  MRR 0.79
+rank_bm25: 510 terimden 1 tanesinin ham Okapi IDF'i negatif (paket bunları epsilon*ortalama ile değiştiriyor): ve(27/30)
+rank_bm25 0.2.2

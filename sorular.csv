@@ -1,0 +1,31 @@
+soru,beklenen_ifade,belge
+Kullanmadığım izin günleri seneye aktarılıyor mu?,en fazla on gün aktarabilirsin,izin.md
+Kaç yıl çalışınca yıllık izin yirmi iki güne çıkıyor?,yirmi iki iş gününe yükselir,izin.md
+Yöneticim izin talebimi onaylamazsa ne olur?,bir üst yöneticiye otomatik,izin.md
+Babalık izni kaç gün?,beş gün babalık,izin.md
+Ev değiştirirken izin alabilir miyim?,Taşınma için,izin.md
+Doktordan aldığım raporu İK'ya götürmem gerekiyor mu?,kâğıt rapor getirmeniz gerekmez,izin.md
+Ankara'da otelde kalırsam en fazla ne kadar ödenir?,4.500 TL,masraf.md
+Park cezası şirket tarafından ödenir mi?,trafik cezaları,masraf.md
+Fişi kendi adıma aldırırsam kabul edilir mi?,Kişi adına düzenlenmiş fişler,masraf.md
+Masrafımı kaç gün içinde bildirmeliyim?,en geç otuz gün içinde,masraf.md
+Masraf ödemeleri hangi günlerde yatıyor?,her ayın 15'inde,masraf.md
+Kurumsal kredi kartını kimler alabiliyor?,20.000 TL,masraf.md
+Haftanın kaç günü evden çalışabilirim?,iki gün evden çalışmak,uzaktan.md
+VPN-403 hatası ne demek?,uzaktan erişim grubunda değildir,uzaktan.md
+"VPN bağlanıyor ama iç sayfalar açılmıyor, ne yapmalıyım?",saatinin doğru olduğunu,uzaktan.md
+Havalimanı wifi'ına bağlanırken nelere dikkat etmeliyim?,VPN açılmadan,uzaktan.md
+Evden çalışanlara masa sandalye desteği var mı?,6.000 TL,uzaktan.md
+Şifremi her üç ayda bir değiştirmem gerekiyor mu?,zorla değiştirilmez,guvenlik.md
+Parolam en az kaç karakter olmalı?,on altı karakter,guvenlik.md
+"Güvenlik anahtarımı kaybettim, kimi aramalıyım?",4357,guvenlik.md
+Sahte olduğunu düşündüğüm bir maili nasıl raporlarım?,Oltalama Bildir,guvenlik.md
+Müşteri verilerini Google Drive'a yükleyebilir miyim?,bulut depolama servislerine yüklenemez,guvenlik.md
+"Laptopum çalındı, ne kadar sürede haber vermeliyim?",iki saat içinde,guvenlik.md
+İlk iş günümde yanımda ne getirmeliyim?,IBAN,ise-baslama.md
+Probasyon dönemi ne kadar sürüyor?,Deneme süresi iki aydır,ise-baslama.md
+KVKK eğitimini ne zamana kadar bitirmeliyim?,ilk ayı dolmadan,ise-baslama.md
+Yemek kartına ayda ne kadar para yükleniyor?,5.500 TL,ise-baslama.md
+Mesai saatleri esnek mi?,istediğin saatte başlayabilirsin,ise-baslama.md
+"İkinci ekran istiyorum, nereden talep ederim?",Donanım Talebi,donanim.md
+"Bilgisayarıma kahve döktüm, tamir parasını ben mi öderim?",ilk seferde şirket,donanim.md

@@ -1,0 +1,10 @@
+Parçalama                  adet  BM25-5 h@3  LaBSE h@3  RRF h@3  bağlam
+Bölüm bazlı                  30        0.83       0.93     0.93     120
+25 kelime, örtüşme 0         46        0.63       0.67     0.70      70
+25 kelime, örtüşme 6         58        0.63       0.80     0.77      72
+50 kelime, örtüşme 0         25        0.70       0.70     0.77     129
+50 kelime, örtüşme 12        28        0.80       0.77     0.73     143
+100 kelime, örtüşme 0        13        0.87       0.90     0.93     248
+100 kelime, örtüşme 25       14        0.83       0.90     0.90     273
+200 kelime, örtüşme 0         7        0.90       0.93     1.00     460
+200 kelime, örtüşme 50        7        0.90       0.93     1.00     482

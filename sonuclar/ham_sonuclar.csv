@@ -1,0 +1,31 @@
+soru,beklenen_ifade,dogru_parca,BM25 (ham kelime),BM25 (ilk 5 harf),Embedding (LaBSE),Hibrit (RRF)
+Kullanmadığım izin günleri seneye aktarılıyor mu?,en fazla on gün aktarabilirsin,Yıllık İzin ve Mazeret İzinleri / Kullanılmayan izinler,4,1,1,1
+Kaç yıl çalışınca yıllık izin yirmi iki güne çıkıyor?,yirmi iki iş gününe yükselir,Yıllık İzin ve Mazeret İzinleri / Yıllık izin hakkı,1,1,1,1
+Yöneticim izin talebimi onaylamazsa ne olur?,bir üst yöneticiye otomatik,Yıllık İzin ve Mazeret İzinleri / İzin talebi nasıl açılır,1,1,1,1
+Babalık izni kaç gün?,beş gün babalık,Yıllık İzin ve Mazeret İzinleri / Mazeret izinleri,1,1,1,1
+Ev değiştirirken izin alabilir miyim?,Taşınma için,Yıllık İzin ve Mazeret İzinleri / Mazeret izinleri,5,6,1,3
+Doktordan aldığım raporu İK'ya götürmem gerekiyor mu?,kâğıt rapor getirmeniz gerekmez,Yıllık İzin ve Mazeret İzinleri / Hastalık raporu,1,1,1,1
+Ankara'da otelde kalırsam en fazla ne kadar ödenir?,4.500 TL,Masraf İadesi Yönergesi / Günlük limitler,2,2,1,1
+Park cezası şirket tarafından ödenir mi?,trafik cezaları,Masraf İadesi Yönergesi / Hangi harcamalar iade edilir,14,15,1,6
+Fişi kendi adıma aldırırsam kabul edilir mi?,Kişi adına düzenlenmiş fişler,Masraf İadesi Yönergesi / Fiş ve fatura kuralları,1,1,5,1
+Masrafımı kaç gün içinde bildirmeliyim?,en geç otuz gün içinde,Masraf İadesi Yönergesi / Başvuru süresi ve ödeme,1,1,1,1
+Masraf ödemeleri hangi günlerde yatıyor?,her ayın 15'inde,Masraf İadesi Yönergesi / Başvuru süresi ve ödeme,2,1,2,1
+Kurumsal kredi kartını kimler alabiliyor?,20.000 TL,Masraf İadesi Yönergesi / Kurumsal kart,1,1,2,1
+Haftanın kaç günü evden çalışabilirim?,iki gün evden çalışmak,Uzaktan Çalışma ve VPN Kullanımı / Kimler evden çalışabilir,1,1,1,1
+VPN-403 hatası ne demek?,uzaktan erişim grubunda değildir,Uzaktan Çalışma ve VPN Kullanımı / Bağlantı sorunları,1,1,1,1
+"VPN bağlanıyor ama iç sayfalar açılmıyor, ne yapmalıyım?",saatinin doğru olduğunu,Uzaktan Çalışma ve VPN Kullanımı / Bağlantı sorunları,1,1,1,1
+Havalimanı wifi'ına bağlanırken nelere dikkat etmeliyim?,VPN açılmadan,Uzaktan Çalışma ve VPN Kullanımı / Kamusal ağlar,1,1,1,1
+Evden çalışanlara masa sandalye desteği var mı?,6.000 TL,Uzaktan Çalışma ve VPN Kullanımı / Ev ofis desteği,1,1,1,1
+Şifremi her üç ayda bir değiştirmem gerekiyor mu?,zorla değiştirilmez,Bilgi Güvenliği Kuralları / Parola kuralları,17,1,1,1
+Parolam en az kaç karakter olmalı?,on altı karakter,Bilgi Güvenliği Kuralları / Parola kuralları,1,1,1,1
+"Güvenlik anahtarımı kaybettim, kimi aramalıyım?",4357,Bilgi Güvenliği Kuralları / İki adımlı doğrulama,20,1,4,1
+Sahte olduğunu düşündüğüm bir maili nasıl raporlarım?,Oltalama Bildir,Bilgi Güvenliği Kuralları / Oltalama e-postaları,9,11,1,2
+Müşteri verilerini Google Drive'a yükleyebilir miyim?,bulut depolama servislerine yüklenemez,Bilgi Güvenliği Kuralları / Veri sınıflandırma,1,1,1,1
+"Laptopum çalındı, ne kadar sürede haber vermeliyim?",iki saat içinde,Bilgi Güvenliği Kuralları / Cihaz kaybı,20,1,1,1
+İlk iş günümde yanımda ne getirmeliyim?,IBAN,İşe Başlama Rehberi / İlk gün,2,3,1,1
+Probasyon dönemi ne kadar sürüyor?,Deneme süresi iki aydır,İşe Başlama Rehberi / Deneme süresi,22,22,1,8
+KVKK eğitimini ne zamana kadar bitirmeliyim?,ilk ayı dolmadan,İşe Başlama Rehberi / Zorunlu eğitimler,1,1,1,1
+Yemek kartına ayda ne kadar para yükleniyor?,5.500 TL,İşe Başlama Rehberi / Yan haklar,1,2,1,1
+Mesai saatleri esnek mi?,istediğin saatte başlayabilirsin,İşe Başlama Rehberi / Çalışma saatleri,1,1,1,1
+"İkinci ekran istiyorum, nereden talep ederim?",Donanım Talebi,Donanım ve Yazılım Talepleri / Ek donanım talebi,1,1,1,1
+"Bilgisayarıma kahve döktüm, tamir parasını ben mi öderim?",ilk seferde şirket,Donanım ve Yazılım Talepleri / Arıza ve onarım,29,6,1,1
